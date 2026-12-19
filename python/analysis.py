@@ -1,3 +1,4 @@
+from pathlib import Path
 import numpy as np, duckdb, pandas as pd
 from scipy.stats import norm, chisquare
 import math
@@ -47,10 +48,7 @@ def generate(seed, lift, harm, share):
     return pd.concat([df, rep, df.iloc[:300]])
 
 
-SQL = """with exposures as (select distinct * from logs where duration>=10),
-firsts as (select * from exposures qualify row_number() over(partition by uid order by hr)=1)
-select arm,count(*) n,sum(watched) AS view_count,count(*) filter(where hide_at>=hr and hide_at<hr+24) hides
-from firsts where hr+24<=192 group by arm order by arm"""
+SQL = (Path(__file__).resolve().parents[1] / "sql/exposures.sql").read_text()
 
 
 def aggregate(logs):

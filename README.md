@@ -1,13 +1,23 @@
 # ReelLab
 
 **Henry Le · Experiment design · SQL · Monte Carlo**  
-[Open the dashboard](https://henryledsai.github.io/ReelLab/) · [Metrics](reports/metrics.json) · [Analysis](src/analysis.py) · [Mobile view](reports/390.png)
+[Open the dashboard](https://henryledsai.github.io/ReelLab/) · [Metrics](reports/metrics.json) · [Analysis](python/analysis.py) · [Mobile view](reports/390.png)
 
 When should a team reject a video opening that increases watch time? This is a synthetic experiment.
 
 Phòng thử nghiệm A/B với dữ liệu mô phỏng. So sánh hai cách mở đầu video, theo dõi tỷ lệ ẩn và kiểm tra nguy cơ kết luận sớm.
 
 [![ReelLab dashboard](docs/cover.png)](https://henryledsai.github.io/ReelLab/)
+
+## Research notebook
+
+[Explore the executed notebook](notebooks/study.ipynb) · [SQL](sql/) · [Dashboard source](frontend/)
+
+![Evaluation and error analysis](reports/figures/evaluation.png)
+
+Open the notebook on GitHub to inspect the outputs. To reproduce it locally, use the Python environment below, install `pip install -r notebooks/requirements.txt`, then run `jupyter lab notebooks/study.ipynb` from the repository root.
+
+The Python modules live in `python/`. The pipeline assembles the HTML in `docs/` from the editable frontend and analysis results. Only the generated HTML is excluded from language counts.
 
 ## Findings
 
@@ -53,4 +63,4 @@ For optional browser tests, install Node.js 20+, run `npm install --no-save play
 
 All events are generated locally. No Meta or Facebook records. Real deployment would require reliable assignment IDs, exposure timestamps, eligibility, a hide-event log and a prespecified analysis horizon. No real campaign performance is claimed.
 
-Versions, input hashes and sources are in [requirements.txt](requirements.txt) and [project.json](project.json). Typography uses [Manrope](web/manrope.txt).
+Versions, input hashes and sources are in [requirements.txt](requirements.txt) and [project.json](project.json). Typography uses [Manrope](frontend/manrope.txt).
