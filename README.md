@@ -1,6 +1,8 @@
 # ReelLab
 
-**Henry Le · Experiment design · SQL · Monte Carlo**  
+**Project owner · [Henry Le](https://github.com/henryledsai)**
+
+Experiment design · SQL · Monte Carlo
 [Open the dashboard](https://henryledsai.github.io/ReelLab/) · [Metrics](reports/metrics.json) · [Analysis](python/analysis.py) · [Mobile view](reports/390.png)
 
 When should a team reject a video opening that increases watch time? This is a synthetic experiment.
