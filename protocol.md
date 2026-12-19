@@ -1,0 +1,5 @@
+# Experiment plan · Simulated traffic only
+
+Randomize users 1:1 within language across 32 fictional pages. First impression of a video at least ten seconds long per eligible user, with a complete 24-hour window before day 8. Primary measure is the probability of watching ten seconds, baseline 30%, minimum detectable lift 1.5 percentage points, two-sided alpha 5%, target power 80%. Guardrail is any hide within 24 hours of that exposure. Baseline 1%, margin +0.3 percentage points, one-sided alpha 5%, power 80% at no harm. Choose the larger sample requirement. Simulate 42,000 assigned users before eligibility checks. No optional stopping.
+
+Check sample ratio with Pearson chi-square (p < .01 stops analysis). Require a positive lower 95% bound on the primary lift and an upper one-sided 95% hide bound below the margin to ship. If observed hide lift exceeds margin, flag harm. Otherwise hold when evidence is insufficient. Use unpooled Wald intervals and pooled z tests for these large samples. Any subgroup view is exploratory. No actual user information or Meta services involved.

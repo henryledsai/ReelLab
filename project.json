@@ -1,0 +1,10 @@
+{
+  "name": "ReelLab",
+  "description": "A short-video A/B experiment simulator with power analysis, guardrails and repeated testing.",
+  "source": "Synthetic experiment \u00b7 32 pages",
+  "color": "#a23946",
+  "logo": "M9 9L23 18L9 27ZM27 10V26",
+  "sources": {},
+  "source_date_utc": "2026-12-19",
+  "seed": 42
+}
